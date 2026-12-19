@@ -39,6 +39,7 @@ Last Updated:
 | [0209-minimum-size-subarray-sum](https://github.com/raj-krish18/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/raj-krish18/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/raj-krish18/leetcode-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/raj-krish18/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2326-spiral-matrix-iv](https://github.com/raj-krish18/leetcode-solutions/tree/master/2326-spiral-matrix-iv) |
 | [2614-prime-in-diagonal](https://github.com/raj-krish18/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2615-sum-of-distances](https://github.com/raj-krish18/leetcode-solutions/tree/master/2615-sum-of-distances) |
@@ -134,6 +135,7 @@ Last Updated:
 | [0142-linked-list-cycle-ii](https://github.com/raj-krish18/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raj-krish18/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/raj-krish18/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/raj-krish18/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -142,4 +144,8 @@ Last Updated:
 |  |
 | ------- |
 | [2326-spiral-matrix-iv](https://github.com/raj-krish18/leetcode-solutions/tree/master/2326-spiral-matrix-iv) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/raj-krish18/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
